@@ -50,8 +50,6 @@ To run the code, please use the following command:
 This is a sample command intended to show the usage of different flags available. The checkpoints can be downloaded from [Liang-ZX/skilldiffuser-finetune-init](https://huggingface.co/Liang-ZX/skilldiffuser-finetune-init).
 (The checkpoint is used for fine-tuning, not for evaluation directly.)
 
-If you would like to evaluate the model directly, please see [this issue](https://github.com/Liang-ZX/SkillDiffuser/issues/2#issuecomment-2377606631).
-
 If you would like to evaluate the model directly, you can try this [checkpoint](https://huggingface.co/Liang-ZX/skilldiffuser-lorel-sawyer-eval) by using
 
 ```bash
@@ -60,7 +58,7 @@ python hrl/main_hot.py env=lorel_sawyer_obs method=traj_option dt.n_layer=1 dt.n
 
 And you may meet a misalignment when loading the checkpoint. You had better modify the self.embed_ln in dec_encoder.py to the following version. And please also modify the dimension of self.embed_ln in class initialization to `hidden_size + self.act_dim`.
 ![image](https://github.com/user-attachments/assets/35707bb4-30c2-4028-8282-47078e59492b)
-
+Please also refer to [this issue](https://github.com/Liang-ZX/SkillDiffuser/issues/2#issuecomment-2377606631).
 
 ## License
 
